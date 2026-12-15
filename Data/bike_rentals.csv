@@ -1,0 +1,101 @@
+Id,Allomas,Tipus,Ugyfel,Nap,Perc,Tav_Km,Dij_HUF,Ertekeles
+1,Széll Kálmán tér,Városi,Bérletes,szerda,140,19.0,2960,3
+2,Széll Kálmán tér,Gyerek,Alkalmi,vasárnap,80,6.5,1300,5
+3,Batthyány tér,Tandem,Alkalmi,csütörtök,65,8.5,3650,3
+4,Nyugati pályaudvar,Tandem,Alkalmi,szombat,73,7.6,4050,3
+5,Nyugati pályaudvar,Városi,Alkalmi,csütörtök,27,4.5,875,4
+6,Széll Kálmán tér,Elektromos,Bérletes,péntek,66,13.9,2620,3
+7,Kálvin tér,Városi,Bérletes,kedd,116,16.9,2480,4
+8,Kálvin tér,Városi,Alkalmi,vasárnap,115,13.6,3075,4
+9,Móricz Zsigmond körtér,Elektromos,Alkalmi,péntek,165,46.5,7725,5
+10,Móricz Zsigmond körtér,Tandem,Alkalmi,szerda,115,16.5,6150,5
+11,Batthyány tér,Városi,Alkalmi,csütörtök,111,18.9,2975,1
+12,Batthyány tér,Gyerek,Alkalmi,szombat,48,3.9,820,3
+13,Örs vezér tere,Gyerek,Alkalmi,vasárnap,7,0.6,205,5
+14,Batthyány tér,Tandem,Alkalmi,szombat,27,3.3,1750,4
+15,Kálvin tér,Városi,Bérletes,péntek,130,20.3,2760,1
+16,Nyugati pályaudvar,Városi,Alkalmi,szombat,52,9.2,1500,4
+17,Széll Kálmán tér,Városi,Alkalmi,szombat,104,16.1,2800,3
+18,Széll Kálmán tér,Gyerek,Alkalmi,szombat,28,1.8,520,1
+19,Kálvin tér,Gyerek,Alkalmi,kedd,78,5.7,1270,5
+20,Batthyány tér,Elektromos,Alkalmi,péntek,24,4.2,1380,4
+21,Örs vezér tere,Tandem,Alkalmi,péntek,66,9.3,3700,4
+22,Kálvin tér,Tandem,Alkalmi,szombat,192,27.4,10000,4
+23,Batthyány tér,Elektromos,Alkalmi,szombat,71,19.0,3495,3
+24,Batthyány tér,Elektromos,Alkalmi,szombat,151,27.9,7095,4
+25,Batthyány tér,Elektromos,Alkalmi,hétfő,12,2.1,840,2
+26,Nyugati pályaudvar,Városi,Alkalmi,vasárnap,143,23.8,3775,5
+27,Móricz Zsigmond körtér,Városi,Alkalmi,szombat,32,4.5,1000,4
+28,Széll Kálmán tér,Városi,Alkalmi,szombat,18,3.0,650,4
+29,Széll Kálmán tér,Elektromos,Alkalmi,péntek,138,38.2,6510,3
+30,Örs vezér tere,Elektromos,Alkalmi,péntek,100,23.8,4800,5
+31,Széll Kálmán tér,Városi,Bérletes,hétfő,92,16.0,2000,5
+32,Széll Kálmán tér,Városi,Alkalmi,szerda,107,15.3,2875,4
+33,Kálvin tér,Gyerek,Bérletes,szombat,23,1.3,360,4
+34,Nyugati pályaudvar,Gyerek,Bérletes,szombat,27,1.6,400,5
+35,Széll Kálmán tér,Tandem,Alkalmi,szerda,88,11.6,4800,5
+36,Nyugati pályaudvar,Városi,Alkalmi,kedd,121,21.7,3225,4
+37,Örs vezér tere,Elektromos,Bérletes,szombat,88,17.1,3410,4
+38,Batthyány tér,Elektromos,Alkalmi,csütörtök,30,6.1,1650,5
+39,Széll Kálmán tér,Városi,Bérletes,péntek,136,15.1,2880,4
+40,Nyugati pályaudvar,Tandem,Alkalmi,hétfő,136,19.9,7200,4
+41,Nyugati pályaudvar,Városi,Bérletes,kedd,120,18.9,2560,4
+42,Örs vezér tere,Elektromos,Alkalmi,szerda,93,21.9,4485,2
+43,Móricz Zsigmond körtér,Tandem,Alkalmi,vasárnap,38,5.2,2300,2
+44,Nyugati pályaudvar,Gyerek,Alkalmi,szombat,52,3.4,880,4
+45,Batthyány tér,Városi,Alkalmi,szerda,22,3.6,750,3
+46,Batthyány tér,Városi,Alkalmi,vasárnap,127,17.3,3375,2
+47,Örs vezér tere,Gyerek,Alkalmi,szombat,70,4.5,1150,4
+48,Kálvin tér,Elektromos,Alkalmi,vasárnap,188,49.0,8760,2
+49,Széll Kálmán tér,Városi,Alkalmi,hétfő,117,15.3,3125,4
+50,Batthyány tér,Gyerek,Alkalmi,szerda,58,4.8,970,3
+51,Batthyány tér,Elektromos,Bérletes,kedd,18,3.3,890,4
+52,Móricz Zsigmond körtér,Városi,Alkalmi,péntek,35,4.9,1075,4
+53,Örs vezér tere,Elektromos,Bérletes,szombat,107,21.2,4090,5
+54,Kálvin tér,Városi,Alkalmi,vasárnap,45,8.3,1325,5
+55,Móricz Zsigmond körtér,Gyerek,Alkalmi,szerda,36,3.2,640,4
+56,Széll Kálmán tér,Elektromos,Alkalmi,vasárnap,83,21.9,4035,4
+57,Kálvin tér,Tandem,Bérletes,szombat,121,15.8,5160,3
+58,Kálvin tér,Tandem,Alkalmi,szerda,131,14.3,6950,5
+59,Nyugati pályaudvar,Elektromos,Alkalmi,péntek,136,26.1,6420,4
+60,Móricz Zsigmond körtér,Tandem,Alkalmi,péntek,96,11.6,5200,5
+61,Széll Kálmán tér,Elektromos,Alkalmi,szombat,169,44.1,7905,3
+62,Nyugati pályaudvar,Elektromos,Bérletes,szombat,23,4.4,1070,5
+63,Széll Kálmán tér,Elektromos,Bérletes,szombat,18,4.5,890,3
+64,Kálvin tér,Elektromos,Bérletes,csütörtök,140,33.9,5280,5
+65,Örs vezér tere,Városi,Bérletes,kedd,20,2.5,560,3
+66,Móricz Zsigmond körtér,Városi,Alkalmi,péntek,50,7.8,1450,3
+67,Örs vezér tere,Elektromos,Alkalmi,kedd,21,5.7,1245,2
+68,Móricz Zsigmond körtér,Városi,Bérletes,szerda,8,1.2,320,2
+69,Móricz Zsigmond körtér,Tandem,Bérletes,szombat,49,5.8,2280,4
+70,Széll Kálmán tér,Elektromos,Alkalmi,péntek,125,29.1,5925,5
+71,Móricz Zsigmond körtér,Tandem,Bérletes,szombat,55,8.1,2520,4
+72,Batthyány tér,Elektromos,Bérletes,csütörtök,108,22.6,4130,3
+73,Örs vezér tere,Elektromos,Alkalmi,szombat,83,16.6,4035,5
+74,Nyugati pályaudvar,Gyerek,Alkalmi,szombat,26,1.7,490,2
+75,Batthyány tér,Városi,Bérletes,hétfő,18,2.2,520,1
+76,Batthyány tér,Városi,Alkalmi,csütörtök,29,5.4,925,3
+77,Móricz Zsigmond körtér,Elektromos,Alkalmi,vasárnap,146,37.3,6870,3
+78,Széll Kálmán tér,Tandem,Bérletes,vasárnap,60,8.7,2720,5
+79,Nyugati pályaudvar,Városi,Alkalmi,vasárnap,50,6.2,1450,2
+80,Kálvin tér,Tandem,Alkalmi,péntek,75,11.7,4150,5
+81,Kálvin tér,Tandem,Alkalmi,szombat,85,9.5,4650,2
+82,Nyugati pályaudvar,Városi,Bérletes,kedd,64,7.8,1440,2
+83,Széll Kálmán tér,Gyerek,Alkalmi,vasárnap,38,2.2,670,2
+84,Nyugati pályaudvar,Városi,Alkalmi,hétfő,29,4.1,925,3
+85,Nyugati pályaudvar,Városi,Bérletes,péntek,55,7.0,1260,4
+86,Batthyány tér,Elektromos,Alkalmi,péntek,66,16.7,3270,2
+87,Batthyány tér,Gyerek,Alkalmi,vasárnap,23,1.5,445,2
+88,Széll Kálmán tér,Elektromos,Bérletes,szombat,116,23.7,4420,5
+89,Széll Kálmán tér,Elektromos,Alkalmi,péntek,80,21.9,3900,2
+90,Széll Kálmán tér,Gyerek,Alkalmi,szombat,41,2.3,715,4
+91,Móricz Zsigmond körtér,Elektromos,Alkalmi,szombat,196,53.8,9120,4
+92,Nyugati pályaudvar,Városi,Alkalmi,vasárnap,123,13.9,3275,1
+93,Kálvin tér,Városi,Alkalmi,vasárnap,64,8.3,1800,2
+94,Batthyány tér,Tandem,Alkalmi,péntek,139,19.0,7350,5
+95,Nyugati pályaudvar,Gyerek,Alkalmi,péntek,83,4.8,1345,4
+96,Kálvin tér,Városi,Bérletes,szombat,110,19.4,2360,2
+97,Széll Kálmán tér,Gyerek,Bérletes,csütörtök,26,2.1,390,5
+98,Örs vezér tere,Városi,Bérletes,szombat,124,21.8,2640,2
+99,Batthyány tér,Gyerek,Alkalmi,vasárnap,36,2.2,640,3
+100,Móricz Zsigmond körtér,Elektromos,Alkalmi,vasárnap,95,21.7,4575,4
